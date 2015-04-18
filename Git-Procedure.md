@@ -29,4 +29,4 @@ git commit -m "Your commit message here"
 git push
 ```
  
-Creating a pull request and merging code will be done thro
+Creating a pull request and merging code will be done through GitHub - ask Kevin for help if you need
